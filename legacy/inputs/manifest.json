@@ -1,0 +1,108 @@
+{
+  "source": "citylearn-project/CityLearn",
+  "files": [
+    {
+      "file": "Building_1.csv",
+      "url": "https://raw.githubusercontent.com/citylearn-project/CityLearn/599a970669daf77f8409ce970aca79e9f03d9047/data/datasets/citylearn_challenge_2022_phase_all_plus_evs/Building_1.csv",
+      "bytes": 349472,
+      "sha256": "2f3ac93f7fe9997ef6c574ba377d2a15f978f1d746ff24ef5275340c60f2cfb7"
+    },
+    {
+      "file": "Building_2.csv",
+      "url": "https://raw.githubusercontent.com/citylearn-project/CityLearn/599a970669daf77f8409ce970aca79e9f03d9047/data/datasets/citylearn_challenge_2022_phase_all_plus_evs/Building_2.csv",
+      "bytes": 349890,
+      "sha256": "0a6e7f4448153d848aa2eacdae236022a04aa1928179987cad10618aed376d6e"
+    },
+    {
+      "file": "Building_3.csv",
+      "url": "https://raw.githubusercontent.com/citylearn-project/CityLearn/599a970669daf77f8409ce970aca79e9f03d9047/data/datasets/citylearn_challenge_2022_phase_all_plus_evs/Building_3.csv",
+      "bytes": 351294,
+      "sha256": "ac77b4518bef5d956c85bd7246ef2f506cedc897d1e604dbaa035f6e2a4efb56"
+    },
+    {
+      "file": "Building_4.csv",
+      "url": "https://raw.githubusercontent.com/citylearn-project/CityLearn/599a970669daf77f8409ce970aca79e9f03d9047/data/datasets/citylearn_challenge_2022_phase_all_plus_evs/Building_4.csv",
+      "bytes": 349143,
+      "sha256": "bc5c83dbd738c3bc1f6b1eb9ba8bf1ce1d6a07b1f0eb1fd8c0ed3ab98b92ad8f"
+    },
+    {
+      "file": "Building_5.csv",
+      "url": "https://raw.githubusercontent.com/citylearn-project/CityLearn/599a970669daf77f8409ce970aca79e9f03d9047/data/datasets/citylearn_challenge_2022_phase_all_plus_evs/Building_5.csv",
+      "bytes": 351597,
+      "sha256": "aa7ac4a9e29006a85563a56138beab88d7f7aa398c1a226edbf5929abf69ec4e"
+    },
+    {
+      "file": "Building_6.csv",
+      "url": "https://raw.githubusercontent.com/citylearn-project/CityLearn/599a970669daf77f8409ce970aca79e9f03d9047/data/datasets/citylearn_challenge_2022_phase_all_plus_evs/Building_6.csv",
+      "bytes": 352803,
+      "sha256": "b09e3da68d7e90bbcc0cde2a1f73f06269f000c2d3dff4ed3840e8a8d4e08c9a"
+    },
+    {
+      "file": "Building_7.csv",
+      "url": "https://raw.githubusercontent.com/citylearn-project/CityLearn/599a970669daf77f8409ce970aca79e9f03d9047/data/datasets/citylearn_challenge_2022_phase_all_plus_evs/Building_7.csv",
+      "bytes": 355959,
+      "sha256": "12f41bc6f2f8b67fe87a67fafc36e91f0119fc5b2bb2cd9590277eeb3b330ae5"
+    },
+    {
+      "file": "Building_8.csv",
+      "url": "https://raw.githubusercontent.com/citylearn-project/CityLearn/599a970669daf77f8409ce970aca79e9f03d9047/data/datasets/citylearn_challenge_2022_phase_all_plus_evs/Building_8.csv",
+      "bytes": 350322,
+      "sha256": "b2ef0bbe84b0631f1175acc46cf4e4f2f049fb6040fc9d906f886ed36c91cfd0"
+    },
+    {
+      "file": "Building_9.csv",
+      "url": "https://raw.githubusercontent.com/citylearn-project/CityLearn/599a970669daf77f8409ce970aca79e9f03d9047/data/datasets/citylearn_challenge_2022_phase_all_plus_evs/Building_9.csv",
+      "bytes": 350743,
+      "sha256": "9220efb28f127c7de57919b09f06b52ae6deef3ceae9970e45f05d54c9ee8ece"
+    },
+    {
+      "file": "Building_10.csv",
+      "url": "https://raw.githubusercontent.com/citylearn-project/CityLearn/599a970669daf77f8409ce970aca79e9f03d9047/data/datasets/citylearn_challenge_2022_phase_all_plus_evs/Building_10.csv",
+      "bytes": 350338,
+      "sha256": "14150f119baed57ecb011e19a10186e3bb6d0a68e18197baf32858422bdfd272"
+    },
+    {
+      "file": "Building_11.csv",
+      "url": "https://raw.githubusercontent.com/citylearn-project/CityLearn/599a970669daf77f8409ce970aca79e9f03d9047/data/datasets/citylearn_challenge_2022_phase_all_plus_evs/Building_11.csv",
+      "bytes": 348375,
+      "sha256": "b6fb6693a4210d141899100f4000737a4669497f4c3819f1fc0fea56c697cf69"
+    },
+    {
+      "file": "Building_12.csv",
+      "url": "https://raw.githubusercontent.com/citylearn-project/CityLearn/599a970669daf77f8409ce970aca79e9f03d9047/data/datasets/citylearn_challenge_2022_phase_all_plus_evs/Building_12.csv",
+      "bytes": 370582,
+      "sha256": "c59bfa40cc25ab1e4659c6be7358fdcc48882090e84201415b19c7e17851153d"
+    },
+    {
+      "file": "Building_13.csv",
+      "url": "https://raw.githubusercontent.com/citylearn-project/CityLearn/599a970669daf77f8409ce970aca79e9f03d9047/data/datasets/citylearn_challenge_2022_phase_all_plus_evs/Building_13.csv",
+      "bytes": 348310,
+      "sha256": "032886ddc241a6107d8acf0919c29a89eb53ec5675e41671aab86f59d50f8cf7"
+    },
+    {
+      "file": "Building_14.csv",
+      "url": "https://raw.githubusercontent.com/citylearn-project/CityLearn/599a970669daf77f8409ce970aca79e9f03d9047/data/datasets/citylearn_challenge_2022_phase_all_plus_evs/Building_14.csv",
+      "bytes": 353945,
+      "sha256": "ded731263ffa7ba51ab7093bd655ec2b21cd4e4cb347c56cf002dabc92d909e0"
+    },
+    {
+      "file": "Building_15.csv",
+      "url": "https://raw.githubusercontent.com/citylearn-project/CityLearn/599a970669daf77f8409ce970aca79e9f03d9047/data/datasets/citylearn_challenge_2022_phase_all_plus_evs/Building_15.csv",
+      "bytes": 350364,
+      "sha256": "b4688c45ff18a7ba044c57e84479d74a88cf7fe33c33f2ad786b76e83edca1ac"
+    },
+    {
+      "file": "Building_16.csv",
+      "url": "https://raw.githubusercontent.com/citylearn-project/CityLearn/599a970669daf77f8409ce970aca79e9f03d9047/data/datasets/citylearn_challenge_2022_phase_all_plus_evs/Building_16.csv",
+      "bytes": 347297,
+      "sha256": "8d148c5e09898422f8c2729b5cff91500893f15fced92c500562aa56c3387bd9"
+    },
+    {
+      "file": "Building_17.csv",
+      "url": "https://raw.githubusercontent.com/citylearn-project/CityLearn/599a970669daf77f8409ce970aca79e9f03d9047/data/datasets/citylearn_challenge_2022_phase_all_plus_evs/Building_17.csv",
+      "bytes": 347469,
+      "sha256": "c76af70c06d930f5af888b8221cf84795f3789be62c91aad158f2f1cbd481923"
+    }
+  ],
+  "upstream_commit": "599a970669daf77f8409ce970aca79e9f03d9047"
+}
