@@ -1,0 +1,95 @@
+{
+  "provider": "Ausgrid",
+  "dataset": "Solar home electricity data (1 July 2010 to 30 June 2013)",
+  "website_terms": "https://www.ausgrid.com.au/disclaimer",
+  "normalization": "Hash the entire CSV, including its title and header, with Python hashlib.sha256(b'\\n'.join(data.splitlines())).hexdigest(). This matches prepare.py.",
+  "files": {
+    "2010.csv": {
+      "start": "2010-07-01",
+      "end": "2011-06-30",
+      "days": 365,
+      "raw_rows_excluding_title_header": 269735,
+      "normalized_sha256": "a537c4d3507bff06b75631012a402c0b3bd2cb661703fb53cd89ce48e4bba86e",
+      "mirrors": [
+        {
+          "repository": "guillecanovas/tfg-guillermo-canovas",
+          "commit": "198206d57449f244dd505a672919551e2ea204ff",
+          "path": "datasets/Ausgrid/data/2010-2011 Solar home electricity data.csv",
+          "size": 63621419,
+          "git_blob_sha1": "c07c504c312360fb9e8d8bc33640166383f089c4",
+          "url": "https://raw.githubusercontent.com/guillecanovas/tfg-guillermo-canovas/198206d57449f244dd505a672919551e2ea204ff/datasets/Ausgrid/data/2010-2011%20Solar%20home%20electricity%20data.csv",
+          "sha256": "2fc1f615e22fbd8ec350cdb19f7465d3a038453fc2ffd19473ef1bd38fd28289",
+          "line_endings": "CRLF"
+        },
+        {
+          "repository": "JonasSievers/Personalized-Federated-Reinforcement-Learning",
+          "commit": "9354729ce635efb41ff3c4bc8ff70af28b6fc69c",
+          "path": "data/0_raw/2010-2011 Solar home electricity data.csv",
+          "size": 63351682,
+          "git_blob_sha1": "e752ddfea0a9295ffb8c28b83e0cdd5dff030ab4",
+          "url": "https://raw.githubusercontent.com/JonasSievers/Personalized-Federated-Reinforcement-Learning/9354729ce635efb41ff3c4bc8ff70af28b6fc69c/data/0_raw/2010-2011%20Solar%20home%20electricity%20data.csv",
+          "sha256": "94e8a6a2badcb9540c4e5c2bf14e5fa670fe3bee65eab14d7798d6608f3cf353",
+          "line_endings": "LF"
+        }
+      ]
+    },
+    "2011.csv": {
+      "start": "2011-07-01",
+      "end": "2012-06-30",
+      "days": 366,
+      "raw_rows_excluding_title_header": 270304,
+      "normalized_sha256": "7612ea1c4c0287f7c5ed3ffe1129be1d0f2ce5c635d3bbacf78f75b12242269d",
+      "mirrors": [
+        {
+          "repository": "guillecanovas/tfg-guillermo-canovas",
+          "commit": "198206d57449f244dd505a672919551e2ea204ff",
+          "path": "datasets/Ausgrid/data/2011-2012 Solar home electricity data v2.csv",
+          "size": 64222510,
+          "git_blob_sha1": "323a0c580e6e1a304c9a38421cb5d228047d85a5",
+          "url": "https://raw.githubusercontent.com/guillecanovas/tfg-guillermo-canovas/198206d57449f244dd505a672919551e2ea204ff/datasets/Ausgrid/data/2011-2012%20Solar%20home%20electricity%20data%20v2.csv",
+          "sha256": "a7d6abd1369311a5566e00d249141fd8aec28e9faba0bc928788607d961fc8c8",
+          "line_endings": "CRLF"
+        },
+        {
+          "repository": "JonasSievers/Personalized-Federated-Reinforcement-Learning",
+          "commit": "9354729ce635efb41ff3c4bc8ff70af28b6fc69c",
+          "path": "data/0_raw/2011-2012 Solar home electricity data.csv",
+          "size": 63952204,
+          "git_blob_sha1": "02f8feed9a6e3be9246b849f6bd74f9cb7049add",
+          "url": "https://raw.githubusercontent.com/JonasSievers/Personalized-Federated-Reinforcement-Learning/9354729ce635efb41ff3c4bc8ff70af28b6fc69c/data/0_raw/2011-2012%20Solar%20home%20electricity%20data.csv",
+          "sha256": "2d61dcdd18fae8eda5bec3dc800cd05d7bd0ddef6d4cfd6d0ab26a03544de940",
+          "line_endings": "LF"
+        }
+      ]
+    },
+    "2012.csv": {
+      "start": "2012-07-01",
+      "end": "2013-06-30",
+      "days": 365,
+      "raw_rows_excluding_title_header": 268557,
+      "normalized_sha256": "53261a4aa1087020f3939c4d1ebb5ed144a8e134e5866700fae2d7b9941af617",
+      "mirrors": [
+        {
+          "repository": "marcjene/PV_Disaggregation",
+          "commit": "3a77104f6d976763216bfbfdfdc439191549e417",
+          "path": "data/Ausgrid/2012-2013 Solar home electricity data v2.csv",
+          "size": 63514165,
+          "git_blob_sha1": "a12bbf2bc296db0d6e39206fbacd1ba4ceada631",
+          "url": "https://raw.githubusercontent.com/marcjene/PV_Disaggregation/3a77104f6d976763216bfbfdfdc439191549e417/data/Ausgrid/2012-2013%20Solar%20home%20electricity%20data%20v2.csv",
+          "sha256": "dbae48e59f98b371288f2c68f6fa38104505cfbdfd86e15fb061abb2521698c6",
+          "line_endings": "LF"
+        },
+        {
+          "repository": "JonasSievers/Personalized-Federated-Reinforcement-Learning",
+          "commit": "9354729ce635efb41ff3c4bc8ff70af28b6fc69c",
+          "path": "data/0_raw/2012-2013 Solar home electricity data.csv",
+          "size": 63514165,
+          "git_blob_sha1": "a12bbf2bc296db0d6e39206fbacd1ba4ceada631",
+          "url": "https://raw.githubusercontent.com/JonasSievers/Personalized-Federated-Reinforcement-Learning/9354729ce635efb41ff3c4bc8ff70af28b6fc69c/data/0_raw/2012-2013%20Solar%20home%20electricity%20data.csv",
+          "sha256": "dbae48e59f98b371288f2c68f6fa38104505cfbdfd86e15fb061abb2521698c6",
+          "line_endings": "LF"
+        }
+      ]
+    }
+  }
+}
