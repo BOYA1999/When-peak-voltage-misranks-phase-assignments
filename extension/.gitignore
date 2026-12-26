@@ -1,0 +1,11 @@
+/results/
+/grid/raw/
+/grid/path_metrics.json
+/grid/*.csv
+!/grid/hashes.csv
+/inputs/*.csv
+/profiles/*.csv
+/profiles/*.npz
+/profiles/*.json
+!/profiles/sources.json
+*.log
